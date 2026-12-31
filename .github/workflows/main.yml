@@ -15,8 +15,6 @@ jobs:
       - name: Print a message
         run: echo "Hello, world!"
 
-
-jobs:
   run-dev:
     runs-on: ubuntu-latest
 
