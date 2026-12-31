@@ -17,12 +17,21 @@ jobs:
 
   run-dev:
     runs-on: ubuntu-latest
-
+    
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
       - name: Run development script
         run: |
           echo "Running development script..."
-          npm run dev
+          npm run dev -- --host 0.0.0.0
