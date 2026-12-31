@@ -15,3 +15,21 @@ jobs:
       - name: Print a message
         run: echo "Hello, world!"
 
+name: Run Dev
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  run-dev:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
+      - name: Run development script
+        run: |
+          echo "Running development script..."
+          npm run dev
