@@ -15,11 +15,6 @@ jobs:
       - name: Print a message
         run: echo "Hello, world!"
 
-name: Run Dev
-
-on:
-  push:
-    branches: ["main"]
 
 jobs:
   run-dev:
